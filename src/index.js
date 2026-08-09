@@ -10,6 +10,7 @@ import TwoSumComp from './components/twoSumComp';
 import ArrayStateComp from './components/arrayStateComp';
 import StudentArrayComp from './components/studentArrayComp';
 import QuizComp from './components/quizComp';
+import ShowDataOnClickComp from './components/showDataOnClickComp';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
@@ -20,7 +21,8 @@ root.render(
     {/* <TwoSumComp /> */}
     {/* <ArrayStateComp /> */}
     {/* <StudentArrayComp /> */}
-    <QuizComp />
+    {/* <QuizComp /> */}
+    <ShowDataOnClickComp />
   </React.StrictMode>
 );
 
