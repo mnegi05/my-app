@@ -16,6 +16,7 @@ import ShowArrayListComp from './components/showArrayListComp';
 import ShowStoreProductComp from './components/showStoreProductComp';
 import CountingMachineComp from './components/countingMachineComp';
 import PhotoPage from './components/photoPage';
+import VisitorSystem from './components/visitorSystem';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
@@ -32,7 +33,8 @@ root.render(
     {/* <ShowArrayListComp /> */}
     {/* <ShowStoreProductComp /> */}
     {/* <CountingMachineComp /> */}
-    <PhotoPage />
+    {/* <PhotoPage /> */}
+    <VisitorSystem />
   </React.StrictMode>
 );
 
