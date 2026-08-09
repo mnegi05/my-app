@@ -14,6 +14,7 @@ import ShowDataOnClickComp from './components/showDataOnClickComp';
 import ShowContactDetailsComp from './components/showContactDetailsComp';
 import ShowArrayListComp from './components/showArrayListComp';
 import ShowStoreProductComp from './components/showStoreProductComp';
+import CountingMachineComp from './components/countingMachineComp';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
@@ -28,7 +29,8 @@ root.render(
     {/* <ShowDataOnClickComp /> */}
     {/* <ShowContactDetailsComp /> */}
     {/* <ShowArrayListComp /> */}
-    <ShowStoreProductComp />
+    {/* <ShowStoreProductComp /> */}
+    <CountingMachineComp />
   </React.StrictMode>
 );
 
