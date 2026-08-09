@@ -19,6 +19,7 @@ import PhotoPage from './components/photoPage';
 import VisitorSystem from './components/visitorSystem';
 import ProductNavDisplay from './components/productNavDisplay';
 import CourseComponent from './components/courseComponent';
+import MainComponents from './components/mainComponents';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
@@ -38,7 +39,8 @@ root.render(
     {/* <PhotoPage /> */}
     {/* <VisitorSystem /> */}
     {/* <ProductNavDisplay /> */}
-    <CourseComponent />
+    {/* <CourseComponent /> */}
+    <MainComponents />
   </React.StrictMode>
 );
 
