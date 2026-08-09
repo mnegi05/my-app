@@ -13,6 +13,7 @@ import QuizComp from './components/quizComp';
 import ShowDataOnClickComp from './components/showDataOnClickComp';
 import ShowContactDetailsComp from './components/showContactDetailsComp';
 import ShowArrayListComp from './components/showArrayListComp';
+import ShowStoreProductComp from './components/showStoreProductComp';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
@@ -26,7 +27,8 @@ root.render(
     {/* <QuizComp /> */}
     {/* <ShowDataOnClickComp /> */}
     {/* <ShowContactDetailsComp /> */}
-    <ShowArrayListComp />
+    {/* <ShowArrayListComp /> */}
+    <ShowStoreProductComp />
   </React.StrictMode>
 );
 
