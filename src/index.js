@@ -4,11 +4,12 @@ import './index.css';
 import reportWebVitals from './reportWebVitals';
 import 'bootstrap/dist/css/bootstrap.css'
 import HelloWorld from './components/helloWorld';
-
+import DefineReact from './components/defineReact';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <HelloWorld />
+    {/* <HelloWorld /> */}
+    <DefineReact />
   </React.StrictMode>
 );
 
