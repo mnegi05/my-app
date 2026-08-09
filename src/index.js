@@ -9,6 +9,7 @@ import ThreeStringComp from './components/threeStringComp';
 import TwoSumComp from './components/twoSumComp';
 import ArrayStateComp from './components/arrayStateComp';
 import StudentArrayComp from './components/studentArrayComp';
+import QuizComp from './components/quizComp';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
@@ -18,7 +19,8 @@ root.render(
     {/* <ThreeStringComp /> */}
     {/* <TwoSumComp /> */}
     {/* <ArrayStateComp /> */}
-    <StudentArrayComp />
+    {/* <StudentArrayComp /> */}
+    <QuizComp />
   </React.StrictMode>
 );
 
