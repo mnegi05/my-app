@@ -21,6 +21,7 @@ import ProductNavDisplay from './components/productNavDisplay';
 import CourseComponent from './components/courseComponent';
 import MainComponents from './components/mainComponents';
 import MainComponents2 from './components/mainComponents2';
+import MainComponent from './components/laptop/mainComponent';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
@@ -42,7 +43,8 @@ root.render(
     {/* <ProductNavDisplay /> */}
     {/* <CourseComponent /> */}
     {/* <MainComponents /> */}
-    <MainComponents2 />
+    {/* <MainComponents2 /> */}
+    <MainComponent />
   </React.StrictMode>
 );
 
