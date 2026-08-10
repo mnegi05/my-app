@@ -22,6 +22,7 @@ import CourseComponent from './components/courseComponent';
 import MainComponents from './components/mainComponents';
 import MainComponents2 from './components/mainComponents2';
 import MainComponent from './components/laptop/mainComponent';
+import MainComponents3 from './components/mainComponents3';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
@@ -44,7 +45,8 @@ root.render(
     {/* <CourseComponent /> */}
     {/* <MainComponents /> */}
     {/* <MainComponents2 /> */}
-    <MainComponent />
+    {/* <MainComponent /> */}
+    <MainComponents3 />
   </React.StrictMode>
 );
 
